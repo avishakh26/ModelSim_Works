@@ -30,10 +30,10 @@ loop:
     bne  $s0, $at, skip
     li   $s3, 1
 skip:
-    # bgez taken / not taken
+    # bgez not taken for -5 -> falls through, s4 = 7
     li   $s4, 0
     li   $at, -5
-    bgez $at, skip2         # not taken
+    bgez $at, skip2         # not taken (-5 < 0)
     li   $s4, 7
 skip2:
     # procedure call: s5 = square(7) = 49
@@ -57,11 +57,11 @@ end:
 
 square:                     # v0 = a0 * a0 (repeated addition)
     li   $v0, 0
-    move $t0, $a0
+    move $a3, $a0
 sqloop:
-    beq  $t0, $zero, sqdone
+    beq  $a3, $zero, sqdone
     add  $v0, $v0, $a0
-    addi $t0, $t0, -1
+    addi $a3, $a3, -1
     j    sqloop
 sqdone:
     jr   $ra
@@ -74,8 +74,8 @@ sumsq:                      # v0 = a0^2 + a1^2   (nested jal, saves $ra on stack
     lw   $a0, 4($sp)        # a0 = a1
     sw   $v0, 4($sp)        # keep first square
     jal  square
-    lw   $t1, 4($sp)
-    add  $v0, $v0, $t1
+    lw   $a2, 4($sp)
+    add  $v0, $v0, $a2
     lw   $ra, 0($sp)
     addi $sp, $sp, 8
     jr   $ra
