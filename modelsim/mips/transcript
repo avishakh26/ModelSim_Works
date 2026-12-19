@@ -1,0 +1,22 @@
+# vsim -c work.control_tb -do "run -all; quit -f" 
+# Start time: 01:46:29 on Dec 19,2026
+# Loading work.control_tb
+# Loading work.Control_unit
+# run -all
+# ADD   op=000000 fn=100000 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# LW    op=100011 fn=000000 | RegDst=0 ALUSrc=1 MemToReg=1 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# SW    op=101011 fn=000000 | RegDst=0 ALUSrc=1 MemToReg=0 RegWrite=0 MemWrite=1 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# J     op=000010 fn=000000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=0 MemWrite=0 PCSrc=0 ALUctl=0010 Jump=1 JR=0 JAL=0 Shift=0
+# JAL   op=000011 fn=000000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=1 JR=0 JAL=1 Shift=0
+# JR    op=000000 fn=001000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=0 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=1 JAL=0 Shift=0
+# SLL   op=000000 fn=000000 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0101 Jump=0 JR=0 JAL=0 Shift=1
+# SRL   op=000000 fn=000010 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0110 Jump=0 JR=0 JAL=0 Shift=1
+# BEQ taken  PCSrc=1
+# BNE taken  PCSrc=1
+# ** Note: $stop    : control_tb.v(25)
+#    Time: 100 ns  Iteration: 0  Instance: /control_tb
+# Break in Module control_tb at control_tb.v line 25
+# Stopped at control_tb.v line 25
+#  quit -f
+# End time: 01:46:29 on Dec 19,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

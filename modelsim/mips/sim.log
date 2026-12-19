@@ -1,0 +1,10 @@
+# ADD   op=000000 fn=100000 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# LW    op=100011 fn=000000 | RegDst=0 ALUSrc=1 MemToReg=1 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# SW    op=101011 fn=000000 | RegDst=0 ALUSrc=1 MemToReg=0 RegWrite=0 MemWrite=1 PCSrc=0 ALUctl=0000 Jump=0 JR=0 JAL=0 Shift=0
+# J     op=000010 fn=000000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=0 MemWrite=0 PCSrc=0 ALUctl=0010 Jump=1 JR=0 JAL=0 Shift=0
+# JAL   op=000011 fn=000000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=1 JR=0 JAL=1 Shift=0
+# JR    op=000000 fn=001000 | RegDst=0 ALUSrc=0 MemToReg=0 RegWrite=0 MemWrite=0 PCSrc=0 ALUctl=0000 Jump=0 JR=1 JAL=0 Shift=0
+# SLL   op=000000 fn=000000 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0101 Jump=0 JR=0 JAL=0 Shift=1
+# SRL   op=000000 fn=000010 | RegDst=1 ALUSrc=0 MemToReg=0 RegWrite=1 MemWrite=0 PCSrc=0 ALUctl=0110 Jump=0 JR=0 JAL=0 Shift=1
+# BEQ taken  PCSrc=1
+# BNE taken  PCSrc=1

@@ -1,0 +1,56 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/modelsim/mips
+vcontrol_tb
+Z1 !s110 1797623188
+!i10b 1
+!s100 z;zBZ8KTHk6BI7ZTIhJoL3
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I=da9l<Djin1]XWPhXSbN`0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1797623187
+8control_tb.v
+Fcontrol_tb.v
+!i122 0
+L0 2 26
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1797623188.000000
+!s107 control_tb.v|control.v|
+Z7 !s90 control.v|control_tb.v|
+!i113 1
+Z8 tCvgOpt 0
+vControl_unit
+R1
+!i10b 1
+!s100 M530gAeN@Dn_VTHXT<02M0
+R2
+IZZ09f<<4]_Ie5fZD6?eOH3
+R3
+R0
+R4
+8control.v
+Fcontrol.v
+!i122 0
+L0 14 81
+R5
+r1
+!s85 0
+31
+R6
+Z9 !s107 control_tb.v|control.v|
+R7
+!i113 1
+R8
+n@control_unit

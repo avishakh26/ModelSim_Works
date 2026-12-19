@@ -1,0 +1,121 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/modelsim/alu
+valu32
+Z1 !s110 1797623477
+!i10b 1
+!s100 1`0H65M@:FS:LUMB@@ek62
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IXGDn=;mKkF385QeXQ8P>Q1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1797623477
+Z5 8alu32.v
+Z6 Falu32.v
+!i122 4
+L0 60 29
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1797623477.000000
+!s107 alu32_tb.v|alu32.v|
+Z9 !s90 alu32.v|alu32_tb.v|
+!i113 1
+Z10 tCvgOpt 0
+valu32_tb
+R1
+!i10b 1
+!s100 8c38dD_HE`D=<V>6IaAC11
+R2
+IWj]X22OU@R]KJgHPBGz::3
+R3
+R0
+w1797622885
+8alu32_tb.v
+Falu32_tb.v
+!i122 4
+L0 2 56
+R7
+r1
+!s85 0
+31
+R8
+Z11 !s107 alu32_tb.v|alu32.v|
+R9
+!i113 1
+R10
+vfull_adder_en
+R1
+!i10b 1
+!s100 RQdXz^=KEl5^d4RN=akmR3
+R2
+IEH[0U`;iNk_b`^cWdDk5T0
+R3
+R0
+R4
+R5
+R6
+!i122 4
+L0 39 19
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vmux2x1
+R1
+!i10b 1
+!s100 fiB6CP<XCQO?fojcgGC[L1
+R2
+I8ZBofQahO?G]B1]D8R1WQ1
+R3
+R0
+R4
+R5
+R6
+!i122 4
+L0 21 5
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vmux4x1
+R1
+!i10b 1
+!s100 ^R08SCYc=WfXgA@LAWN<H3
+R2
+Ia1UVkkbYffCYac[Ilz<SB0
+R3
+R0
+R4
+R5
+R6
+!i122 4
+L0 28 9
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
